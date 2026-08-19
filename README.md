@@ -1,3 +1,5 @@
+
+
 # 🎲 Monopoly 🎲 - A Multiplayer React.js and Peer.js Game
 
 [3.9.23] Taking A Break so i disabled firebase [accounts and so on, system that are not completed]
@@ -29,6 +31,8 @@ export default {
 	PEER_DEBUG_LEVEL: <number?>, // optional, default 0
 };
 ```
+
+Then run `npm run dev` to start the web app.
 
 ## Legal Disclaimer
 
